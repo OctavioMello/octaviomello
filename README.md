@@ -30,14 +30,22 @@ Software Engineering student at FIAP, currently focused on building a solid foun
 - Developing practical projects with clean structure  
 
 ---
+## 🚀 Projects
 
+### Shopping Cart (JavaScript)
+Simple cart system focusing on:
+- DOM manipulation
+- State management (total calculation)
+- Event handling
+
+---
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=OctavioMello&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=OctavioMello&theme=tokyonight&hide_border=true" />
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OctavioMello&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OctavioMello&theme=tokyonight" />
 
 </div>
 
