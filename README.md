@@ -1,42 +1,19 @@
-# Hey, I'm Octávio Souza 👋
+# Hello, I'm Octávio Mello 👋
 
-Software Engineering student focused on building **systems that actually solve real problems**, not just meet requirements.
-
-My current focus is **JavaScript and fullstack development**, with an emphasis on:
-- Problem-solving through logic and structured thinking
-- Building clean, functional, and scalable applications
-- Understanding *why* things work — not just *how*
+Software Engineering student at FIAP, currently focused on building a solid foundation in software development, with emphasis on JavaScript and problem-solving.
 
 ---
 
-## 🧠 How I Think
+## 🚀 About Me
 
-Most developers jump straight into code.
-
-I don’t.
-
-I start with:
-- What is the real problem?
-- Where does the user struggle?
-- What is unnecessary complexity?
-
-Because in the end, good software is not about features —  
-it's about **removing friction**.
+- Software Engineering student (FIAP)
+- Focused on backend and fullstack fundamentals
+- Experience with academic projects involving system design and problem analysis
+- Strong interest in building efficient and scalable solutions
 
 ---
 
-## 🚀 What I'm Working On
-
-Right now, I'm focused on:
-
-- Strengthening my **JavaScript fundamentals**
-- Practicing **logic and problem-solving daily**
-- Building small projects with **real purpose**, not just tutorials
-- Developing consistency after breaks and setbacks
-
----
-
-## ⚙️ Tech Stack (Current Focus)
+## ⚙️ Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=javascript" />
@@ -44,45 +21,13 @@ Right now, I'm focused on:
   <img src="https://skillicons.dev/icons?i=css" />
 </p>
 
-> I'm intentionally keeping my stack focused while I build strong fundamentals.
-
 ---
 
-## 📈 Current Challenge
+## 📌 Current Focus
 
-Recently, I went through a period where I lost rhythm in my studies.
-
-Instead of jumping ahead, I'm rebuilding from the ground up:
-- Revisiting core concepts
-- Practicing logic consistently
-- Prioritizing understanding over speed
-
-This phase is about **long-term growth, not short-term performance**.
-
----
-
-## 🎯 What Drives Me
-
-I’m not aiming to be just another developer.
-
-I want to become someone who:
-- Understands problems deeply
-- Builds efficient and well-thought solutions
-- Delivers real impact through technology
-
----
-
-## 🌐 Connect with me
-
-<p>
-  <a href="SEU_LINKEDIN_AQUI">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-
-  <a href="mailto:SEU_EMAIL_AQUI">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-</p>
+- Strengthening core programming logic  
+- Deepening JavaScript knowledge  
+- Developing practical projects with clean structure  
 
 ---
 
@@ -90,7 +35,22 @@ I want to become someone who:
 
 <div align="center">
 
-| ![Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=SEU_USER&theme=radical) | ![Repos](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SEU_USER&theme=radical) |
-|:-:|:-:|
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=OctavioMello&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OctavioMello&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
+---
+
+## 🌐 Connect with me
+
+<p>
+  <a href="https://www.linkedin.com/in/oct%C3%A1vio-mello-a2323a3b3/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+
+  <a href="mailto:octaviomellocovredesouza@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+</p>
