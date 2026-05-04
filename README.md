@@ -1,36 +1,96 @@
-# 👋 Olá, eu sou o Octávio
+# Hey, I'm Octávio Souza 👋
 
-🎓 Estudante de Engenharia de Software  
-💻 Focado em desenvolvimento Back-end  
-🚀 Construindo projetos para evoluir lógica e programação  
+Software Engineering student focused on building **systems that actually solve real problems**, not just meet requirements.
 
----
-
-## 🛠️ Tecnologias
-
-- JavaScript
-- Python
-- HTML & CSS
-- Git & GitHub
+My current focus is **JavaScript and fullstack development**, with an emphasis on:
+- Problem-solving through logic and structured thinking
+- Building clean, functional, and scalable applications
+- Understanding *why* things work — not just *how*
 
 ---
 
-## 📂 Projetos em destaque
+## 🧠 How I Think
 
-🔹 [🎯 Jogo do Número Secreto](https://github.com/OctavioMello/Jogo-Do-Numero-Secreto)  
-🔹 [📄 Currículo em HTML](https://github.com/OctavioMello/curriculo)  
-🔹 [🧠 Calculadora de Média](https://github.com/OctavioMello/calculadora-media)
+Most developers jump straight into code.
+
+I don’t.
+
+I start with:
+- What is the real problem?
+- Where does the user struggle?
+- What is unnecessary complexity?
+
+Because in the end, good software is not about features —  
+it's about **removing friction**.
 
 ---
 
-## 📈 Em aprendizado
+## 🚀 What I'm Working On
 
-- Estruturas de dados
-- Desenvolvimento back-end
-- Boas práticas de código
+Right now, I'm focused on:
+
+- Strengthening my **JavaScript fundamentals**
+- Practicing **logic and problem-solving daily**
+- Building small projects with **real purpose**, not just tutorials
+- Developing consistency after breaks and setbacks
 
 ---
 
-## 📫 Contato
+## ⚙️ Tech Stack (Current Focus)
 
-🔗 LinkedIn: https://www.linkedin.com/in/oct%C3%A1vio-mello-a2323a3b3/
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript" />
+  <img src="https://skillicons.dev/icons?i=html" />
+  <img src="https://skillicons.dev/icons?i=css" />
+</p>
+
+> I'm intentionally keeping my stack focused while I build strong fundamentals.
+
+---
+
+## 📈 Current Challenge
+
+Recently, I went through a period where I lost rhythm in my studies.
+
+Instead of jumping ahead, I'm rebuilding from the ground up:
+- Revisiting core concepts
+- Practicing logic consistently
+- Prioritizing understanding over speed
+
+This phase is about **long-term growth, not short-term performance**.
+
+---
+
+## 🎯 What Drives Me
+
+I’m not aiming to be just another developer.
+
+I want to become someone who:
+- Understands problems deeply
+- Builds efficient and well-thought solutions
+- Delivers real impact through technology
+
+---
+
+## 🌐 Connect with me
+
+<p>
+  <a href="SEU_LINKEDIN_AQUI">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+
+  <a href="mailto:SEU_EMAIL_AQUI">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+| ![Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=SEU_USER&theme=radical) | ![Repos](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SEU_USER&theme=radical) |
+|:-:|:-:|
+
+</div>
