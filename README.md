@@ -1,15 +1,16 @@
 # Hello, I'm Octávio Mello 👋
 
-Software Engineering student at FIAP, currently focused on building a solid foundation in software development, with emphasis on JavaScript and problem-solving.
+Software Engineering student at FIAP, currently focused on building a solid foundation in software development, with an increasing interest in backend development, JavaScript, and problem-solving.
 
 ---
 
 ## 🚀 About Me
 
-- Software Engineering student (FIAP)
-- Focused on backend and fullstack fundamentals
-- Experience with academic projects involving system design and problem analysis
-- Strong interest in building efficient and scalable solutions
+* Software Engineering student at FIAP
+* Currently focusing on backend development fundamentals
+* Experience with academic projects involving web development, system design, and problem analysis
+* Hands-on experience with JavaScript, React, C/C++, Arduino, and Edge Computing
+* Strong interest in building practical, well-structured solutions and continuously improving my technical skills
 
 ---
 
@@ -18,29 +19,55 @@ Software Engineering student at FIAP, currently focused on building a solid foun
 <p>
   <img src="https://skillicons.dev/icons?i=java" />
   <img src="https://skillicons.dev/icons?i=javascript" />
+  <img src="https://skillicons.dev/icons?i=react" />
   <img src="https://skillicons.dev/icons?i=html" />
   <img src="https://skillicons.dev/icons?i=css" />
-  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://skillicons.dev/icons?i=cpp" />
+  <img src="https://skillicons.dev/icons?i=arduino" />
+  <img src="https://skillicons.dev/icons?i=git" />
+  <img src="https://skillicons.dev/icons?i=github" />
 </p>
 
 ---
 
 ## 📌 Current Focus
 
-- Strengthening core programming logic  
-- Deepening JavaScript knowledge  
-- Developing practical projects with clean structure  
+* Strengthening core programming logic
+* Deepening Java and JavaScript knowledge
+* Learning backend development fundamentals
+* Developing practical projects with clean and organized structure
+* Exploring Edge Computing and embedded systems
 
 ---
+
 ## 🚀 Projects
 
-### Shopping Cart (JavaScript)
-Simple cart system focusing on:
-- DOM manipulation
-- State management (total calculation)
-- Event handling
+### Vision Assist AI (React)
+
+Academic project developed during a FIAP Sprint, focused on accessibility for university students with visual impairments.
+
+* React and JavaScript application
+* Component-based development
+* Focus on accessibility and user experience
+* Team-based development during an academic Sprint
+
+🔗 [View repository](https://github.com/OctavioMello/Sprint-3-Web-Dev)
 
 ---
+
+### UrbanHeat Edge Station (C/C++)
+
+Academic Edge Computing project focused on environmental monitoring using sensors and Arduino.
+
+* Sensor data collection
+* Local data processing
+* Arduino-based embedded system
+* Practical application of Edge Computing concepts
+
+🔗 [View repository](https://github.com/OctavioMello/UrbanHeat-Edge-Station)
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -64,3 +91,4 @@ Simple cart system focusing on:
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
 </p>
+
