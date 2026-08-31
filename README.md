@@ -16,9 +16,11 @@ Software Engineering student at FIAP, currently focused on building a solid foun
 ## ⚙️ Tech Stack
 
 <p>
+  <img src="https://skillicons.dev/icons?i=java" />
   <img src="https://skillicons.dev/icons?i=javascript" />
   <img src="https://skillicons.dev/icons?i=html" />
   <img src="https://skillicons.dev/icons?i=css" />
+  <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
 ---
